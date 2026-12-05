@@ -1080,7 +1080,7 @@ const Bx = z("Youtube", [["path", {
     whatsappNumber: "923333777204",
     whatsappDisplayNumber: "+923333777204",
     freeDeliveryThreshold: 2999,
-    standardDeliveryFee: 200,
+    standardDeliveryFee: 250,
     email: "support@scrubiehub.pk",
     instagram: "scrubie_hub.pk",
     facebook: "scrubiehub.pk",
